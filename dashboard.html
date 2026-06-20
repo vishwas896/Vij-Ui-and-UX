@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard | VIJ Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Universal Navigation Component -->
+    <script src="components.js"></script>
+
+    <main class="dashboard-wrapper">
+        <!-- Dashboard Header & Switcher -->
+        <header class="dashboard-header" style="padding-bottom: 0;">
+            <div style="display: flex; justify-content: space-between; width: 100%; align-items: flex-start; margin-bottom: 24px;">
+                <div>
+                    <h1 id="dashboardTitle">Personal Dashboard</h1>
+                    <p id="dashboardSubtitle">Manage your social life and personal network.</p>
+                </div>
+                
+                <div class="mode-switcher dashboard-switcher">
+                    <div class="toggle-container" id="modeToggle">
+                        <div class="toggle-btn personal active">Personal</div>
+                        <div class="toggle-btn professional">Professional</div>
+                        <div class="slider"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dynamic Dashboard Tabs -->
+            <div class="dashboard-tabs" id="dashboardTabs" style="display: flex; gap: 24px; border-top: 1px solid var(--border-color); padding-top: 16px;">
+                <!-- Injected by JS -->
+            </div>
+        </header>
+
+        <!-- Main Layout Split -->
+        <div class="dashboard-main-split" style="display: grid; grid-template-columns: 280px 1fr 300px; gap: 24px; margin-top: 24px;">
+            <!-- Left Sidebar -->
+            <aside class="dashboard-left" id="dashboardLeft">
+            </aside>
+
+            <!-- Center Content -->
+            <section class="dashboard-center" id="dashboardCenter">
+            </section>
+
+            <!-- Right Sidebar -->
+            <aside class="dashboard-right" id="dashboardRight">
+            </aside>
+        </div>
+
+    </main>
+
+    <script src="roles.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

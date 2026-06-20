@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VIJ | Welcome to the Future of Work</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hero { text-align: center; padding: 120px 20px; background: linear-gradient(135deg, var(--bg-main), #fff); }
+        .hero h1 { font-size: 56px; color: var(--text-primary); margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--text-secondary); max-width: 600px; margin: 0 auto 40px auto; }
+        .landing-nav { display: flex; justify-content: space-between; padding: 20px 40px; background: #fff; border-bottom: 1px solid var(--border-color); }
+        .landing-nav h1 { color: var(--color-vij-blue); font-size: 28px; }
+        .landing-nav div { display: flex; gap: 16px; align-items: center; }
+        .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; max-width: 1200px; margin: 60px auto; padding: 0 20px; }
+        .feature-card { padding: 40px; background: #fff; border-radius: var(--radius-lg); border: 1px solid var(--border-color); text-align: center; }
+        .feature-card h3 { margin: 16px 0; font-size: 24px; }
+    </style>
+</head>
+<body>
+    <nav class="landing-nav">
+        <h1>VIJ</h1>
+        <div>
+            <a href="auth.html" class="btn-ghost">Log In</a>
+            <a href="auth.html" class="btn-primary">Sign Up</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>The Professional Network<br>Reimagined.</h1>
+        <p>Connect with friends, build your career roadmap, and find your dream job—all in one intelligent platform.</p>
+        <a href="auth.html" class="btn-primary" style="font-size: 18px; padding: 14px 32px !important;">Join VIJ Today</a>
+    </header>
+
+    <section class="feature-grid">
+        <div class="feature-card">
+            <h3>Dual Dashboards</h3>
+            <p>Seamlessly switch between managing your personal social life and your professional career trajectory.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Intelligent Hiring</h3>
+            <p>For recruiters, our matching algorithms and visual pipelines make finding talent faster than ever.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Career Roadmaps</h3>
+            <p>Don't just look for jobs. See exactly what skills you need to reach your ultimate career goals.</p>
+        </div>
+    </section>
+</body>
+</html>

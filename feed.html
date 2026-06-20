@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIJ | Professional Social Network & Career Platform</title>
+    <meta name="description" content="VIJ is the ultimate Professional Social Network, Career Growth Platform, and Hiring Mediator. Switch between Personal and Professional modes to manage your life and career.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Universal Navigation Component -->
+    <script src="components.js"></script>
+
+    <!-- Main Application Layout -->
+    <main class="app-layout">
+        
+        <!-- Left Sidebar -->
+        <aside class="left-sidebar">
+            <div class="profile-card">
+                <div class="profile-header"></div>
+                <div class="profile-info">
+                    <img src="https://ui-avatars.com/api/?name=VIJ+User&background=6366f1&color=fff" alt="Profile Picture" class="avatar-large">
+                    <h2 class="user-name">Alex Johnson</h2>
+                    <p class="user-title" id="sidebar-subtitle">Software Engineer | Tech Enthusiast</p>
+                </div>
+                <div class="profile-stats">
+                    <div class="stat">
+                        <span class="stat-value" id="stat-1-val">840</span>
+                        <span class="stat-label">Career Score</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="stat-2-val">95%</span>
+                        <span class="stat-label">Completion</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mode Switcher (Moved below Profile Card) -->
+            <div class="mode-switcher" style="margin-bottom: 24px;">
+                <p class="switch-label">Current Mode</p>
+                <div class="toggle-container" id="modeToggle">
+                    <div class="toggle-btn personal active">Personal</div>
+                    <div class="toggle-btn professional">Professional</div>
+                    <div class="slider"></div>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 style="margin-bottom: 12px; font-size: 14px; text-transform: uppercase; color: var(--text-secondary);">Quick Actions</h3>
+                <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px;">
+                    <li><a href="#" style="color: var(--text-primary); text-decoration: none;"><i class="fa-solid fa-pen-to-square" style="margin-right: 8px; color: var(--color-vij-blue);"></i> Create Post</a></li>
+                    <li><a href="#" style="color: var(--text-primary); text-decoration: none;"><i class="fa-solid fa-file-arrow-up" style="margin-right: 8px; color: var(--color-vij-blue);"></i> Upload Resume</a></li>
+                    <li><a href="jobs.html" style="color: var(--text-primary); text-decoration: none;"><i class="fa-solid fa-briefcase" style="margin-right: 8px; color: var(--color-vij-blue);"></i> Find Jobs</a></li>
+                    <li><a href="#" style="color: var(--text-primary); text-decoration: none;"><i class="fa-solid fa-graduation-cap" style="margin-right: 8px; color: var(--color-vij-blue);"></i> Learning Hub</a></li>
+                </ul>
+            </div>
+
+            <div class="widget">
+                <h3 style="margin-bottom: 12px; font-size: 14px; text-transform: uppercase; color: var(--text-secondary);">Shortcuts</h3>
+                <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px;">
+                    <li><a href="network.html" style="color: var(--text-primary); text-decoration: none;"><i class="fa-solid fa-users" style="margin-right: 8px;"></i> My Network</a></li>
+                    <li><a href="jobs.html" style="color: var(--text-primary); text-decoration: none;"><i class="fa-solid fa-bookmark" style="margin-right: 8px;"></i> Saved Jobs</a></li>
+                    <li><a href="dashboard.html" style="color: var(--text-primary); text-decoration: none;"><i class="fa-solid fa-paper-plane" style="margin-right: 8px;"></i> Applications</a></li>
+                    <li><a href="#" style="color: var(--text-primary); text-decoration: none;"><i class="fa-solid fa-people-group" style="margin-right: 8px;"></i> Communities</a></li>
+                    <li><a href="#" style="color: var(--text-primary); text-decoration: none;"><i class="fa-solid fa-wallet" style="margin-right: 8px;"></i> Wallet</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Center: VIJ Feed -->
+        <section class="feed-container">
+            <!-- Create Post Box -->
+            <div class="create-post">
+                <div class="post-input">
+                    <img src="https://ui-avatars.com/api/?name=User&background=6366f1&color=fff" alt="Profile" class="avatar-small">
+                    <input type="text" id="postInput" placeholder="Share your thoughts, articles, or professional updates...">
+                </div>
+                <div class="post-actions" style="border-top: 1px solid var(--border-color); padding-top: 12px; margin-top: 12px;">
+                    <button><i class="fa-solid fa-image"></i> Media</button>
+                    <button><i class="fa-solid fa-newspaper"></i> Article</button>
+                    <button><i class="fa-solid fa-chart-bar"></i> Poll</button>
+                    <button class="btn-primary" style="margin-left: auto;">Post</button>
+                </div>
+            </div>
+
+            <!-- Feed Filters (Wireframe requirement) -->
+            <div class="feed-filters" style="display: flex; gap: 16px; margin-bottom: 16px; overflow-x: auto; padding-bottom: 8px;">
+                <button class="btn-ghost active" style="background:var(--bg-hover); color:var(--text-primary);">For You</button>
+                <button class="btn-ghost">Professional</button>
+                <button class="btn-ghost">Personal</button>
+                <button class="btn-ghost">Jobs</button>
+                <button class="btn-ghost">Learning</button>
+                <button class="btn-ghost">Trending</button>
+            </div>
+
+            <!-- Feed Posts (Populated by JS) -->
+            <div id="feedPosts">
+                <!-- Posts will be injected here -->
+            </div>
+        </section>
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+            <div class="widget">
+                <h3 style="margin-bottom: 12px; font-size: 14px; text-transform: uppercase; color: var(--text-secondary);">Trending Skills</h3>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                    <span class="skill-badge">React.js <i class="fa-solid fa-arrow-trend-up" style="color:var(--color-success); margin-left:4px;"></i></span>
+                    <span class="skill-badge">Python <i class="fa-solid fa-arrow-trend-up" style="color:var(--color-success); margin-left:4px;"></i></span>
+                    <span class="skill-badge">UI/UX Design</span>
+                    <span class="skill-badge">Data Analysis</span>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 style="margin-bottom: 12px; font-size: 14px; text-transform: uppercase; color: var(--text-secondary);">Recommended Jobs</h3>
+                <div style="display: flex; flex-direction: column; gap: 16px;">
+                    <div style="display: flex; gap: 12px; align-items: center;">
+                        <img src="https://ui-avatars.com/api/?name=Meta&background=0668E1&color=fff" style="width:40px; height:40px; border-radius:8px;">
+                        <div>
+                            <p style="font-weight: 600; font-size: 14px;">Product Designer</p>
+                            <p style="font-size: 12px; color: var(--text-secondary);">Meta • Remote</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 12px; align-items: center;">
+                        <img src="https://ui-avatars.com/api/?name=Stripe&background=635BFF&color=fff" style="width:40px; height:40px; border-radius:8px;">
+                        <div>
+                            <p style="font-weight: 600; font-size: 14px;">Frontend Engineer</p>
+                            <p style="font-size: 12px; color: var(--text-secondary);">Stripe • San Francisco</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 style="margin-bottom: 12px; font-size: 14px; text-transform: uppercase; color: var(--text-secondary);">AI Career Insights</h3>
+                <div style="background: linear-gradient(135deg, rgba(37,99,235,0.1), rgba(99,102,241,0.1)); padding: 16px; border-radius: var(--radius-sm); border: 1px solid rgba(37,99,235,0.2);">
+                    <p style="font-size: 13px; margin-bottom: 8px;"><strong><i class="fa-solid fa-sparkles" style="color: var(--color-vij-blue);"></i> VIJ AI says:</strong></p>
+                    <p style="font-size: 13px; color: var(--text-secondary);">Adding "TypeScript" to your profile could increase your job match rate by 24% this week.</p>
+                </div>
+            </div>
+            
+            <footer class="sidebar-footer">
+                <a href="#">About VIJ</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <p>&copy; 2026 VIJ Network</p>
+            </footer>
+        </aside>
+
+    </main>
+
+    <!-- Floating AI Button -->
+    <button class="ai-fab">
+        <i class="fa-solid fa-robot"></i> VIJ AI
+    </button>
+
+    <script src="roles.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
